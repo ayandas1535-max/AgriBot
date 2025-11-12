@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart AgriBot | AI Farming Assistant for Rent</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts - Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom gradient for hero */
+        .hero-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        /* Custom gradient for CTA */
+        .cta-gradient {
+            background: linear-gradient(135deg, #81FFEF 0%, #F067B4 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="#" class="text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600">
+                Smart AgriBot
+            </a>
+
+            <!-- Desktop Nav -->
+            <div class="hidden lg:flex items-center space-x-6">
+                <a href="#features" class="text-gray-600 hover:text-blue-600 transition duration-300">Features</a>
+                <a href="#impact" class="text-gray-600 hover:text-blue-600 transition duration-300">Impact</a>
+                <a href="#how-it-works" class="text-gray-600 hover:text-blue-600 transition duration-300">How It Works</a>
+                <a href="#pricing" class="text-gray-600 hover:text-blue-600 transition duration-300">Pricing</a>
+                <a href="#contact" class="bg-blue-600 text-white px-5 py-2 rounded-full font-medium hover:bg-blue-700 transition duration-300 shadow-lg">
+                    Get Started
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-btn" class="lg:hidden flex items-center">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 text-gray-700">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden flex-col space-y-4 px-6 pb-6">
+            <a href="#features" class="block text-gray-700 hover:text-blue-600">Features</a>
+            <a href="#impact" class="block text-gray-700 hover:text-blue-600">Impact</a>
+            <a href="#how-it-works" class="block text-gray-700 hover:text-blue-600">How It Works</a>
+            <a href="#pricing" class="block text-gray-700 hover:text-blue-600">Pricing</a>
+            <a href="#contact" class="w-full text-center bg-blue-600 text-white px-5 py-2 rounded-full font-medium hover:bg-blue-700 transition duration-300">
+                Get Started
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-gradient text-white pt-20 pb-32">
+            <div class="container mx-auto px-6 flex flex-col lg:flex-row items-center">
+                <!-- Left Content -->
+                <div class="lg:w-1/2 w-full text-center lg:text-left mb-12 lg:mb-0">
+                    <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-6">
+                        Stop Guessing. Start Growing.
+                    </h1>
+                    <p class="text-lg md:text-xl text-blue-100 mb-8 max-w-lg mx-auto lg:mx-0">
+                        Get instant, AI-powered advice on crop disease, pests, irrigation, and soil health. Rent the future of farming today.
+                    </p>
+                    <div class="flex justify-center lg:justify-start space-x-4">
+                        <a href="#pricing" class="bg-white text-blue-700 px-6 py-3 rounded-full font-bold text-lg hover:bg-gray-100 transition duration-300 shadow-xl transform hover:scale-105">
+                            View Rental Plans
+                        </a>
+                        <a href="#features" class="border-2 border-white text-white px-6 py-3 rounded-full font-bold text-lg hover:bg-white hover:text-blue-700 transition duration-300 transform hover:scale-105">
+                            See Features
+                        </a>
+                    </div>
+                </div>
+                <!-- Right Image -->
+                <div class="lg:w-1/2 w-full flex justify-center">
+                    <img src="asset/Smart AgriBot.png"
+                         onerror="this.src='https://placehold.co/500x500/FFFFFF/764ba2?text=Smart+AgriBot+App&font=inter'"
+                         alt="Smart AgriBot App Interface"
+                         class="rounded-3xl shadow-2xl transform lg:rotate-6 hover:rotate-0 transition-transform duration-500">
+                </div>
+            </div>
+        </section>
+
+        <!-- Problem Section -->
+        <section id="problem" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Farming is Tough. Getting Advice Shouldn't Be.</h2>
+                    <p class="text-lg text-gray-600 max-w-2xl mx-auto">Your farm faces constant pressure. We provide the instant support you need.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Card 1 -->
+                    <div class="bg-gray-50 p-8 rounded-2xl shadow-lg border border-gray-100">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12 text-blue-600 mb-4"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                        <h3 class="text-2xl font-bold mb-3">Environmental Pressures</h3>
+                        <p class="text-gray-600">Battle dynamic threats like erratic climate change, sudden pest outbreaks, and soil degradation with real-time data.</p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="bg-gray-50 p-8 rounded-2xl shadow-lg border border-gray-100">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12 text-blue-600 mb-4"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                        <h3 class="text-2xl font-bold mb-3">Rising Food Demand</h3>
+                        <p class="text-gray-600">The world needs 70% more food by 2050. Our tool helps you maximize your yield efficiently and sustainably.</p>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="bg-gray-50 p-8 rounded-2xl shadow-lg border border-gray-100">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12 text-blue-600 mb-4"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                        <h3 class="text-2xl font-bold mb-3">The Expertise Gap</h3>
+                        <p class="text-gray-600">Stop waiting for an expert. Get instant, personalized, and localized support 24/7, right on your phone.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Your All-in-One AI Farmhand</h2>
+                    <p class="text-lg text-gray-600 max-w-2xl mx-auto">Instant, tailored advice through text or images. Powered by cutting-edge AI.</p>
+                </div>
+
+                <!-- Feature 1: Image Uploads -->
+                <div class="flex flex-col lg:flex-row items-center gap-12 mb-20">
+                    <div class="lg:w-1/2 w-full">
+                        <div class="flex items-center mb-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-8 h-8 text-blue-600 mr-3"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"></path><circle cx="12" cy="13" r="3"></circle></svg>
+                            <h3 class="text-2xl font-bold">Instant Visual Diagnosis</h3>
+                        </div>
+                        <p class="text-lg text-gray-600 mb-6">
+                            Snap a photo of a diseased leaf, an unknown pest, or your soil. Our advanced Computer Vision AI (with 99% accuracy) instantly identifies the issue and provides actionable, science-backed solutions.
+                        </p>
+                        <ul class="list-disc list-inside text-gray-600 space-y-2">
+                            <li>Identify crop diseases</li>
+                            <li>Detect nutrient deficiencies</li>
+                            <li>Recognize harmful pests</li>
+                        </ul>
+                    </div>
+                    <div class="lg:w-1/2 w-full">
+                        <img src="asset/Instant visual diagonisis.png"
+                             onerror="this.src='https://placehold.co/600x400/E8F5E9/4CAF50?text=Phone+Scanning+a+Leaf&font=inter'"
+                             alt="Phone scanning a leaf for disease"
+                             class="rounded-2xl shadow-xl">
+                    </div>
+                </div>
+
+                <!-- Feature 2: Text Queries -->
+                <div class="flex flex-col lg:flex-row-reverse items-center gap-12">
+                    <div class="lg:w-1/2 w-full">
+                        <div class="flex items-center mb-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-8 h-8 text-purple-600 mr-3"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                            <h3 class="text-2xl font-bold">Ask Any Farming Question</h3>
+                        </div>
+                        <p class="text-lg text-gray-600 mb-6">
+                            Use natural language to ask complex questions. Our bot, powered by Google's Gemini AI, understands your intent and provides deep, contextual answers regarding crop care, irrigation schedules, soil health, and more.
+                        </p>
+                        <ul class="list-disc list-inside text-gray-600 space-y-2">
+                            <li>"Best time to plant corn in my area?"</li>
+                            <li>"How to improve soil nitrogen?"</li>
+                            <li>"Natural pest control for aphids"</li>
+                        </ul>
+                    </div>
+                    <div class="lg:w-1/2 w-full">
+                        <img src="asset/AI assistant.png"
+                             onerror="this.src='https://placehold.co/600x400/E8EAF6/3F51B5?text=AI+Chatbot+Conversation&font=inter'"
+                             alt="Chatbot interface showing farming advice"
+                             class="rounded-2xl shadow-xl">
+                    </div>
+                </div>
+
+                <!-- Other Features Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-20">
+                    <!-- Feature 3 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-100">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-10 h-10 text-yellow-500 mb-3"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg>
+                        <h4 class="text-xl font-bold mb-2">Real-Time Weather</h4>
+                        <p class="text-gray-600">Get hyper-local forecasts from OpenWeatherMap, integrated directly into your farming advice.</p>
+                    </div>
+                    <!-- Feature 4 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-100">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-10 h-10 text-green-500 mb-3"><path d="m5 8 6 6"></path><path d="m4 14 6-6 2-3"></path><path d="M2 22h20"></path><path d="M18 3.5c0 1.6-1.3 2.9-2.9 2.9A2.96 2.96 0 0 1 12.2 5a2.96 2.96 0 0 1-1.4-2.5c0-1.6 1.3-2.9 2.9-2.9A2.96 2.96 0 0 1 18 3.5Z"></path><path d="M10 16v6"></path><path d="M14 16v6"></path></svg>
+                        <h4 class="text-xl font-bold mb-2">Multilingual Support</h4>
+                        <p class="text-gray-600">Break language barriers. Our bot supports multiple regional languages to serve diverse communities.</p>
+                    </div>
+                    <!-- Feature 5 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-100">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-10 h-10 text-red-500 mb-3"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"></path></svg>
+                        <h4 class="text-xl font-bold mb-2">Offline Mode</h4>
+                        <p class="text-gray-600">Built for rural connectivity. Our app works in low-bandwidth areas and has an offline mode for essential features.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Impact Section -->
+        <section id="impact" class="py-20 bg-blue-700 text-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">Real-World Impact</h2>
+                    <p class="text-lg text-blue-100 max-w-2xl mx-auto">Our AI guidance empowers farmers, maximizes yields, and promotes sustainability.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                    <!-- Stat 1 -->
+                    <div class="bg-blue-800 p-8 rounded-2xl shadow-xl">
+                        <div class="text-6xl font-extrabold text-blue-300 mb-3">30%</div>
+                        <div class="text-xl font-bold">Reduction in Crop Loss</div>
+                        <p class="text-blue-200 mt-2">Early and accurate disease detection stops problems before they spread.</p>
+                    </div>
+                    <!-- Stat 2 -->
+                    <div class="bg-blue-800 p-8 rounded-2xl shadow-xl">
+                        <div class="text-6xl font-extrabold text-green-300 mb-3">15%</div>
+                        <div class="text-xl font-bold">Yield Improvement</div>
+                        <p class="text-blue-200 mt-2">Farmers using our advice see better harvests within just one season.</p>
+                    </div>
+                    <!-- Stat 3 -->
+                    <div class="bg-blue-800 p-8 rounded-2xl shadow-xl">
+                        <div class="text-6xl font-extrabold text-yellow-300 mb-3">25%+</div>
+                        <div class="text-xl font-bold">Resource Efficiency</div>
+                        <p class="text-blue-200 mt-2">Optimize water and fertilizer use, saving money and protecting the environment.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section id="how-it-works" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Get Started in 3 Simple Steps</h2>
+                </div>
+                <div class="flex flex-col md:flex-row justify-center items-center gap-8 md:gap-4">
+                    <!-- Step 1 -->
+                    <div class="flex flex-col items-center text-center max-w-xs">
+                        <div class="bg-blue-100 text-blue-700 rounded-full w-20 h-20 flex items-center justify-center text-3xl font-bold mb-4">1</div>
+                        <h3 class="text-2xl font-bold mb-2">Choose Your Plan</h3>
+                        <p class="text-gray-600">Select a monthly or annual rental plan that fits the size of your farm.</p>
+                    </div>
+                    <!-- Arrow -->
+                    <div class="hidden md:block text-gray-300 mx-8">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="flex flex-col items-center text-center max-w-xs">
+                        <div class="bg-blue-100 text-blue-700 rounded-full w-20 h-20 flex items-center justify-center text-3xl font-bold mb-4">2</div>
+                        <h3 class="text-2xl font-bold mb-2">Upload or Ask</h3>
+                        <p class="text-gray-600">Open the app and either snap a photo of your crop or type your question.</p>
+                    </div>
+                    <!-- Arrow -->
+                    <div class="hidden md:block text-gray-300 mx-8">
+                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="flex flex-col items-center text-center max-w-xs">
+                        <div class="bg-blue-100 text-blue-700 rounded-full w-20 h-20 flex items-center justify-center text-3xl font-bold mb-4">3</div>
+                        <h3 class="text-2xl font-bold mb-2">Get Instant Advice</h3>
+                        <p class="text-gray-600">Receive an immediate, actionable plan to solve your problem and boost your harvest.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Find the Right Rental Plan</h2>
+                    <p class="text-lg text-gray-600 max-w-2xl mx-auto">Simple, transparent pricing for farms of all sizes. Cancel anytime.</p>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                    
+                    <!-- Plan 1: Starter -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200 flex flex-col">
+                        <h3 class="text-2xl font-bold text-purple-600 mb-3">Starter</h3>
+                        <p class="text-gray-500 mb-6">For small farms or hobbyists</p>
+                        <div class="text-4xl font-extrabold mb-4">
+                            $19<span class="text-lg font-medium text-gray-500">/mo</span>
+                        </div>
+                        <ul class="space-y-3 text-gray-600 mb-8 flex-grow">
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-green-500 mr-2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                50 Text Queries / month
+                            </li>
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-green-500 mr-2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                25 Image Diagnoses / month
+                            </li>
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-green-500 mr-2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                Basic Weather Alerts
+                            </li>
+                        </ul>
+                        <a href="#" class="w-full text-center bg-gray-100 text-gray-800 px-6 py-3 rounded-full font-bold hover:bg-gray-200 transition duration-300">
+                            Choose Starter
+                        </a>
+                    </div>
+
+                    <!-- Plan 2: Pro (Most Popular) -->
+                    <div class="bg-blue-700 text-white p-8 rounded-2xl shadow-2xl border-4 border-blue-300 flex flex-col relative transform scale-105">
+                        <span class="absolute top-0 -mt-4 bg-yellow-300 text-yellow-900 text-sm font-bold px-4 py-1 rounded-full uppercase">Most Popular</span>
+                        <h3 class="text-2xl font-bold mb-3">Pro Farm</h3>
+                        <p class="text-blue-100 mb-6">For professional farms and co-ops</p>
+                        <div class="text-4xl font-extrabold mb-4">
+                            $49<span class="text-lg font-medium text-blue-100">/mo</span>
+                        </div>
+                        <ul class="space-y-3 text-blue-50 mb-8 flex-grow">
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-green-300 mr-2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                Unlimited Text Queries
+                            </li>
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-green-300 mr-2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                150 Image Diagnoses / month
+                            </li>
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-green-300 mr-2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                Hyper-Local Weather & Alerts
+                            </li>
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-green-300 mr-2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                Multilingual Support
+                            </li>
+                        </ul>
+                        <a href="#" class="w-full text-center bg-white text-blue-700 px-6 py-3 rounded-full font-bold hover:bg-gray-100 transition duration-300 shadow-lg">
+                            Start Free Trial
+                        </a>
+                    </div>
+
+                    <!-- Plan 3: Enterprise -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200 flex flex-col">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-3">Enterprise</h3>
+                        <p class="text-gray-500 mb-6">For large operations & custom needs</p>
+                        <div class="text-4xl font-extrabold mb-4">
+                            Custom
+                        </div>
+                        <ul class="space-y-3 text-gray-600 mb-8 flex-grow">
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-green-500 mr-2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                Unlimited Everything
+                            </li>
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-green-500 mr-2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                IoT & Drone Integration
+                            </li>
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-green-500 mr-2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                Dedicated Support & Training
+                            </li>
+                        </ul>
+                        <a href="#contact" class="w-full text-center bg-gray-800 text-white px-6 py-3 rounded-full font-bold hover:bg-gray-700 transition duration-300">
+                            Contact Sales
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA Section -->
+        <section id="contact" class="cta-gradient py-20">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-5xl font-extrabold text-gray-900 mb-6">
+                    Cultivate a Smarter, Sustainable Future
+                </h2>
+                <p class="text-lg md:text-xl text-gray-800 max-w-xl mx-auto mb-10">
+                    Join thousands of farmers transforming their operations with AI.
+                    Start your trial today and see the results for yourself.
+                </p>
+                <a href="#pricing" class="bg-gray-900 text-white px-10 py-4 rounded-full font-bold text-lg hover:bg-gray-700 transition duration-300 shadow-2xl transform hover:scale-105">
+                    Start Your Free Trial
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-16">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <!-- Logo & Copyright -->
+                <div>
+                    <h3 class="text-2xl font-bold text-white mb-4">Smart AgriBot</h3>
+                    <p class="text-sm">&copy; 2025 Smart AgriBot. <br>All rights reserved.</p>
+                </div>
+                <!-- Navigation -->
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Product</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#features" class="hover:text-white">Features</a></li>
+                        <li><a href="#impact" class="hover:text-white">Impact</a></li>
+                        <li><a href="#pricing" class="hover:text-white">Pricing</a></li>
+                    </ul>
+                </div>
+                <!-- Company -->
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Company</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-white">About Us</a></li>
+                        <li><a href="#" class="hover:text-white">Careers</a></li>
+                        <li><a href="#" class="hover:text-white">Blog</a></li>
+                    </ul>
+                </div>
+                <!-- Legal -->
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Legal</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-white">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const menuBtn = document.getElementById('menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const navLinks = mobileMenu.querySelectorAll('a');
+
+            // Toggle menu
+            menuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+                mobileMenu.classList.toggle('flex');
+            });
+
+            // Close menu when a link is clicked
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                    mobileMenu.classList.remove('flex');
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
